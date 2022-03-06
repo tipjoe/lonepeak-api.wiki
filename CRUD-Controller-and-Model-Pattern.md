@@ -78,4 +78,4 @@ We use this CRUD pattern so often that Laravel has some cool features to create 
 * [Models (Eloquent)](https://laravel.com/docs/8.x/eloquent)
 * [Routing](https://laravel.com/docs/8.x/routing)
 
-Other good topics are [Validation](https://laravel.com/docs/8.x/validation#main-content) and [Errors Handling](https://laravel.com/docs/8.x/errors). But don't get buried in documentation. It's better to review that quickly, then go to real code and try to follow how it's working. 
+Other good topics are [Validation](https://laravel.com/docs/8.x/validation#main-content), [Form Requests](https://laravel.com/docs/8.x/validation#form-request-validation), and [Error Handling](https://laravel.com/docs/8.x/errors). But don't get buried in documentation. It's better to review that quickly, then go to real code and try to follow how it's working. 
