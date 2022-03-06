@@ -24,7 +24,7 @@ Let's do an example with user registration on a website. A user visits a site, c
 
 [replace or supplement this text description with visual diagrams]
 
-# Create (C)
+## Create (C)
 1. The form data is sent from the client (browser, app) to a server (e.g. Laravel app). 
 2. The server decides what to do with it based on a few things: type of request (usually HTTP), the request _method_ (GET, POST, PUT, DELETE),  and the route (https://www.website.com/user).
 3. It this case, we're trying to **create** or register a new user in the system so this will be an HTTP POST request to /user
@@ -33,7 +33,7 @@ Let's do an example with user registration on a website. A user visits a site, c
 6. The create method validates the data sent in the request. For example, if registering a user requires a valid email address, if the user mistyped the email as joe.gmail.com instead of joe@gmail.com, validation would fail and the request would "throw an exception" instead of succeeding. 
 7. If the data is valid, the Controller (PHP class) can use the Model (PHP class) to create the new User record in the database (MySql users table). 
 
-# Read (R)
+## Read (R)
 OK, the user is registered and in your web application. They click their "profile" from the menu because they want to change their password. 
 
 1. Clicking "profile" sends an HTTP GET request to /user/1 (1 is the user's ID) from the client to the server. 
@@ -45,7 +45,7 @@ OK, the user is registered and in your web application. They click their "profil
 
 Now the page has the user's data to show in the profile page. 
 
-# Update (U)
+## Update (U)
 The user enters a new password in the password field in the web form and hit's Save.
 
 1. An HTTP PUT request to /user/1 is sent from the client to the server with the new password. 
@@ -53,7 +53,7 @@ The user enters a new password in the password field in the web form and hit's S
 3. UserController::update() confirms this user has permission to update this user record. 
 4. The controller method/action (update()) uses the User model to save the change to the database.
 
-# Delete (D)
+## Delete (D)
 The user decides she hates this web app and wants to delete her account so she goes to her profile page and clicks the big red "Delete" button. 
 
 1. An HTTP DELETE request to /user/1 is sent from the client to the server.
@@ -62,6 +62,7 @@ The user decides she hates this web app and wants to delete her account so she g
 4. The destroy() method uses the User model to delete the record from the database.
 5. destroy() sends a response back to the browser saying the deletion was successful.
 
+# Now Go Follow Real Code
 It's that simple (kind of). Now go to the `lonepeak-api` repository code and follow the code to see these steps happening. 
 
 1. Find the routes/web.php file and pick a line. 
