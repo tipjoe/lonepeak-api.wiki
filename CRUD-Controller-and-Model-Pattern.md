@@ -70,3 +70,12 @@ It's that simple (kind of). Now go to the `lonepeak-api` repository code and fol
 3. In the Controller::action, see how it's checking for permissions, validating data, and using a model to save the data to the database.
 
 If you think the code is missing something it should have, you could be right. Programmers miss little things all the time. This is why writing tests and having other people review code is so important. 
+
+# Extra Laravel Features
+We use this CRUD pattern so often that Laravel has some cool features to create this code much faster. Get familiar with the following Laravel docs. 
+
+* [Controllers](https://laravel.com/docs/8.x/controllers)
+* [Models (Eloquent)](https://laravel.com/docs/8.x/eloquent)
+* [Routing](https://laravel.com/docs/8.x/routing)
+
+Other good topics are [Validation](https://laravel.com/docs/8.x/validation#main-content) and [Errors Handling](https://laravel.com/docs/8.x/errors). But don't get buried in documentation. It's better to review that quickly, then go to real code and try to follow how it's working. 
